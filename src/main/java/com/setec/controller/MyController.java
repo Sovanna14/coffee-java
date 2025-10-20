@@ -21,9 +21,9 @@ public class MyController {
 	@GetMapping({"/","/home"})
 	public String home(Model mod) {
 		Booked booked = new Booked(
-				1,"Chea Rosslyn",
-			    "010222333",
-			    "slyn@gmail.com",
+				1,"Sovanna YI",
+			    "0962192257",
+			    "sovanna14@gmail.com",
 			    "09/09/2025",
 			    "12:00 AM",
 			    2
@@ -56,9 +56,9 @@ public class MyController {
 	@GetMapping("/reservation")
 	public String reservation(Model mod) {
 		Booked booked = new Booked(
-				1,"Chea Rosslyn",
-			    "010222333",
-			    "slyn@gmail.com",
+				1,"Sovanna YI",
+			    "0962192257",
+			    "sovanna14@gmail.com",
 			    "09/09/2025",
 			    "12:00 AM",
 			    2
